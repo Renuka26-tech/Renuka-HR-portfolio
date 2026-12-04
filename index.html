@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Renuka Asa — Senior HR Executive specializing in HR operations, talent acquisition, employee lifecycle management and people analytics.">
+  <title>Renuka Asa | Senior HR Executive</title>
+  <style>
+    :root{--navy:#142b4a;--blue:#315b88;--ink:#172536;--muted:#64748b;--paper:#f5f7fb;--line:#e2e8f0;--white:#fff;--accent:#d9e8f7}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;color:var(--navy);letter-spacing:.2px;text-decoration:none;font-size:1.08rem}
+    .navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#42536a;font-size:.92rem;font-weight:600}
+    .navlinks a:hover{color:var(--blue)}.menu{display:none;background:none;border:0;font-size:1.5rem;color:var(--navy)}
+    .hero{background:linear-gradient(120deg,#142b4a 0%,#244d77 62%,#396b99 100%);color:white;padding:88px 0 82px;overflow:hidden;position:relative}
+    .hero:after{content:"";position:absolute;width:440px;height:440px;border:1px solid rgba(255,255,255,.16);border-radius:50%;right:-110px;top:-150px;box-shadow:0 0 0 45px rgba(255,255,255,.035),0 0 0 95px rgba(255,255,255,.025)}
+    .hero-grid{display:grid;grid-template-columns:1.45fr .7fr;align-items:center;gap:50px;position:relative;z-index:1}
+    .eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:.76rem;font-weight:700;color:#c8def4}
+    h1{font-size:clamp(2.5rem,6vw,4.6rem);line-height:1.06;letter-spacing:-2px;margin:14px 0}
+    .hero h2{font-size:clamp(1.05rem,2vw,1.35rem);font-weight:500;color:#e0ebf7;margin:0 0 18px}
+    .hero p{max-width:660px;color:#e0eaf4;font-size:1.04rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:9px;text-decoration:none;font-weight:700;font-size:.93rem;border:1px solid transparent}
+    .btn-light{background:white;color:var(--navy)}.btn-outline{border-color:rgba(255,255,255,.55);color:white}
+    .monogram{width:220px;height:220px;border-radius:50%;margin:auto;display:grid;place-items:center;background:linear-gradient(145deg,#e7f1fb,#b8d0e8);color:var(--navy);font-size:4.2rem;font-weight:800;letter-spacing:-5px;border:9px solid rgba(255,255,255,.16);box-shadow:0 18px 55px rgba(0,0,0,.18)}
+    section{padding:76px 0}.section-head{margin-bottom:30px}.kicker{color:var(--blue);font-size:.76rem;text-transform:uppercase;letter-spacing:1.8px;font-weight:800}
+    h2.section-title{font-size:clamp(1.8rem,4vw,2.45rem);color:var(--navy);line-height:1.2;margin:8px 0}
+    .lead{max-width:760px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+    .card{background:white;border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:0 8px 26px rgba(20,43,74,.045)}
+    .card h3{margin:0 0 10px;color:var(--navy);font-size:1.12rem}.card p{margin:0;color:var(--muted)}
+    .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .fact{background:#f0f5fb;border-radius:12px;padding:17px}.fact strong{display:block;color:var(--navy);font-size:1.35rem}.fact span{color:var(--muted);font-size:.85rem}
+    .pill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.pill{background:#edf3f9;color:#294b70;padding:8px 12px;border-radius:999px;font-size:.86rem;font-weight:650}
+    .timeline{border-left:2px solid #cbd9e8;margin-left:8px;padding-left:25px}.timeline-item{position:relative;padding:0 0 28px}.timeline-item:before{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--blue);left:-32px;top:7px;border:3px solid #e7eff8}
+    .timeline-item h3{margin:0;color:var(--navy)}.meta{color:var(--blue);font-size:.9rem;font-weight:700}.timeline-item p{color:var(--muted);margin:8px 0 0}
+    .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{border-top:4px solid #7fa4c9}.project small{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:1px}
+    .project ul{padding-left:19px;color:var(--muted);margin-bottom:0}.note{font-size:.86rem;color:var(--muted);margin-top:18px}
+    .cert-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.cert{display:flex;gap:15px;align-items:flex-start}.cert-mark{flex:0 0 42px;height:42px;border-radius:11px;background:#eaf1f8;color:var(--navy);display:grid;place-items:center;font-weight:800}
+    .cert h3{font-size:1rem;margin:0;color:var(--navy)}.cert p{margin:4px 0;color:var(--muted);font-size:.88rem}.cert a{font-size:.86rem;color:var(--blue);font-weight:700;text-decoration:none}
+    .education{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.edu h3{margin:0;color:var(--navy)}.edu .meta{margin:5px 0 8px}.edu p{color:var(--muted);margin:0}
+    .contact{background:var(--navy);color:white;border-radius:20px;padding:38px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{font-size:2rem;margin:0 0 8px}.contact p{color:#d8e5f2;margin:0}
+    .contact .btn{white-space:nowrap}.footer{padding:25px 0;color:var(--muted);font-size:.86rem;text-align:center}
+    .muted-section{background:#edf2f8}
+    @media(max-width:760px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:white;padding:18px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.hero{padding:65px 0}.hero-grid,.about-grid{grid-template-columns:1fr}.monogram{width:160px;height:160px;font-size:3.2rem;grid-row:1}.grid-2,.cert-list,.education{grid-template-columns:1fr}section{padding:58px 0}.contact{align-items:flex-start;flex-direction:column}.contact .btn{white-space:normal}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">RA<span style="color:#7899bb">.</span> Renuka Asa</a>
+    <button class="menu" aria-label="Toggle navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+    <nav class="navlinks">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Human Resources Professional</div>
+        <h1>Renuka Asa</h1>
+        <h2>Senior HR Executive · HR Operations · Talent Acquisition</h2>
+        <p>People-focused HR professional with 3+ years of experience supporting end-to-end recruitment, HR operations, payroll preparation, employee lifecycle management and workplace compliance.</p>
+        <div class="actions">
+          <a class="btn btn-light" href="#experience">Explore my experience</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/asa-renuka-b36168353/" target="_blank" rel="noopener">View LinkedIn profile ↗</a>
+        </div>
+      </div>
+      <div class="monogram" aria-label="Renuka Asa initials">RA</div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">About me</div><h2 class="section-title">Connecting people, processes and performance.</h2>
+        <p class="lead">I work across the employee lifecycle, with a practical focus on reliable HR operations, a positive candidate and employee experience, and accurate people processes.</p></div>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Professional profile</h3>
+          <p>As a Senior HR Executive, I bring more than three years of HR experience across recruitment, onboarding and exit formalities, payroll and attendance coordination, HR documentation, employee query handling and compliance activities. I am interested in continuing to grow in strategic and operational HR, including opportunities in India and internationally.</p>
+        </div>
+        <div class="facts">
+          <div class="fact"><strong>3+ years</strong><span>HR experience</span></div>
+          <div class="fact"><strong>MBA</strong><span>Human Resources</span></div>
+          <div class="fact"><strong>HR Ops</strong><span>Employee lifecycle</span></div>
+          <div class="fact"><strong>India + Global</strong><span>Career interests</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="muted-section" id="experience">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Career journey</div><h2 class="section-title">Professional experience</h2><p class="lead">Experience details below are based on the information currently provided. Add or correct dates before publishing.</p></div>
+      <div class="card">
+        <div class="timeline">
+          <div class="timeline-item">
+            <h3>Senior HR Executive</h3>
+            <div class="meta">KIOT Innovations Pvt. Ltd. · Hyderabad, India · 06 April 2026 – Present</div>
+            <p>Managing and coordinating core HR activities across recruitment, employee onboarding and exits, attendance, leave, payroll preparation, HR documentation and employee support.</p>
+            <div class="pill-list"><span class="pill">End-to-end recruitment</span><span class="pill">Onboarding & exits</span><span class="pill">Payroll preparation</span><span class="pill">Attendance & leave</span><span class="pill">HRMS administration</span><span class="pill">HR compliance</span></div>
+          </div>
+          <div class="timeline-item">
+            <h3>Previous HR experience</h3>
+            <div class="meta">Earlier HR roles · Details to be added</div>
+            <p>Add your previous employer names, job titles, dates and key responsibilities here so the portfolio reflects your complete 3+ year career history.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Areas of expertise</div><h2 class="section-title">Core HR skills</h2><p class="lead">A blend of operational HR capability, people processes and developing analytical skills.</p></div>
+      <div class="card">
+        <div class="pill-list">
+          <span class="pill">End-to-End Recruitment</span><span class="pill">Talent Acquisition</span><span class="pill">Candidate Sourcing & Screening</span><span class="pill">Interview Coordination</span><span class="pill">Offer Management</span><span class="pill">Employee Onboarding</span><span class="pill">Exit Formalities</span><span class="pill">Payroll Preparation</span><span class="pill">Attendance Management</span><span class="pill">Leave Management</span><span class="pill">HR Documentation</span><span class="pill">Employee Relations</span><span class="pill">HRMS</span><span class="pill">POSH Awareness</span><span class="pill">Statutory Compliance</span><span class="pill">People Analytics</span><span class="pill">SAP HCM – Foundational Learning</span><span class="pill">Microsoft Excel</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="muted-section" id="projects">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Practical work</div><h2 class="section-title">HR projects & work samples</h2><p class="lead">Use sanitized, dummy-data examples to demonstrate your process knowledge without disclosing confidential company or employee information.</p></div>
+      <div class="grid-2">
+        <article class="card project"><small>Sample project 01</small><h3>Recruitment Tracker</h3><p>Illustrative tracker to monitor the hiring pipeline from requisition to joining.</p><ul><li>Candidate stage and status tracking</li><li>Interview scheduling and follow-ups</li><li>Offer and joining status overview</li></ul></article>
+        <article class="card project"><small>Sample project 02</small><h3>Attendance & Payroll Preparation</h3><p>Illustrative monthly process for consolidating attendance and preparing payroll inputs for Accounts.</p><ul><li>Attendance and leave reconciliation</li><li>Monthly payroll input checklist</li><li>Exception and correction tracking</li></ul></article>
+        <article class="card project"><small>Sample project 03</small><h3>Employee Lifecycle Checklist</h3><p>Illustrative checklist covering employee joining, documentation, updates and separation.</p><ul><li>Joining documentation checklist</li><li>HRMS employee record updates</li><li>Exit clearance and handover steps</li></ul></article>
+        <article class="card project"><small>Sample project 04</small><h3>HR Reporting & People Analytics</h3><p>Illustrative dashboard concepts for organizing HR information and identifying trends.</p><ul><li>Recruitment and headcount summaries</li><li>Attendance and leave trends</li><li>Workforce planning indicators</li></ul></article>
+      </div>
+      <p class="note">These are portfolio project descriptions, not claims of specific quantified results. Add screenshots or downloadable samples after preparing anonymized versions of your own work.</p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Professional development</div><h2 class="section-title">Certifications</h2></div>
+      <div class="cert-list">
+        <div class="card cert"><div class="cert-mark">TA</div><div><h3>ATS and Talent Acquisition Expert Certification</h3><p>NextInHR · Issued August 2026 · Credential ID: NHR-CERT-2026-078589-SW1</p><a href="https://nextinhr.com/view-certificate/EXAM_78589_a245e40b-5353-4aa6-9586_7216734229_6353" target="_blank" rel="noopener">Verify credential ↗</a></div></div>
+        <div class="card cert"><div class="cert-mark">POSH</div><div><h3>POSH Certification</h3><p>Keka Academy · Issued August 2026 · Credential ID: 13EDB1E61-139316517</p><a href="https://academy.keka.com/all-achievement-verification?avsid=13EDB1E61-139316517" target="_blank" rel="noopener">Verify credential ↗</a></div></div>
+        <div class="card cert"><div class="cert-mark">PA</div><div><h3>Data-Driven HR: AI-Powered People Analytics for Workforce Planning and Employee Experience</h3><p>LinkedIn Learning · Issued August 2026</p><a href="https://www.linkedin.com/learning/certificates/b309af58c120c91378db087dc7d22266089974bac3eb031e7e7c6f7da7afa69b/" target="_blank" rel="noopener">View certificate ↗</a></div></div>
+        <div class="card cert"><div class="cert-mark">SAP</div><div><h3>SAP Human Capital Management</h3><p>LinkedIn Learning · Issued July 2026</p><a href="https://www.linkedin.com/learning/certificates/d71b1e2165c28fae8e4839182961ebe1482e220229dbd422ec3b3385489c7993/" target="_blank" rel="noopener">View certificate ↗</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="muted-section" id="education">
+    <div class="wrap">
+      <div class="section-head"><div class="kicker">Academic background</div><h2 class="section-title">Education</h2></div>
+      <div class="education">
+        <div class="card edu"><h3>Master of Business Administration (MBA)</h3><div class="meta">Human Resources Management · Osmania University</div><p>October 2024 – June 2026<br><strong>First Division with Distinction</strong></p></div>
+        <div class="card edu"><h3>Bachelor of Commerce (B.Com)</h3><div class="meta">Business/Commerce, General · Osmania University</div><p>September 2019 – August 2022<br><strong>CGPA: 7.91/10</strong></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div><div class="kicker" style="color:#c8def4">Let's connect</div><h2>Open to meaningful HR opportunities.</h2><p>For professional enquiries, collaborations and HR opportunities in India or internationally, connect with me on LinkedIn.</p></div>
+        <a class="btn btn-light" href="https://www.linkedin.com/in/asa-renuka-b36168353/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap">© <span id="year"></span> Renuka Asa · HR Professional Portfolio</div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+</body>
+</html>
